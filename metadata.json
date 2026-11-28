@@ -1,0 +1,8 @@
+{
+  "name": "Sala Amarela — Sem Saída",
+  "description": "Jogo 3D em primeira pessoa em uma sala amarela infinita cheia de anomalias e objetos bugados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
